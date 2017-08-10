@@ -1,6 +1,3 @@
-Welcome to the R_stuff wiki!
-
-
 lapply
 From base v3.4.1
 by R-core R-core@R-project.org
