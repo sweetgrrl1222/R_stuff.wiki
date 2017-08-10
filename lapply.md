@@ -12,14 +12,15 @@ replicate is a wrapper for the common use of sapply for repeated evaluation of a
 
 simplify2array() is the utility called from sapply() when simplify is not false and is similarly called from mapply().
 
-Keywords
-list, iteration
+
 Usage
-lapply(X, FUN, …)
-sapply(X, FUN, …, simplify = TRUE, USE.NAMES = TRUE)
 
-vapply(X, FUN, FUN.VALUE, …, USE.NAMES = TRUE)
+`lapply(X, FUN, …)`
 
-replicate(n, expr, simplify = "array")
+`sapply(X, FUN, …, simplify = TRUE, USE.NAMES = TRUE)`
 
-simplify2array(x, higher = TRUE)
+`vapply(X, FUN, FUN.VALUE, …, USE.NAMES = TRUE)`
+
+`replicate(n, expr, simplify = "array")`
+
+`simplify2array(x, higher = TRUE)`
