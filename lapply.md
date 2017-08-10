@@ -1,7 +1,7 @@
-lapply
-From base v3.4.1
-by R-core R-core@R-project.org
-Apply A Function Over A List Or Vector
+From base v3.4.1 by R-core R-core@R-project.org
+
+### Apply A Function Over A List Or Vector
+
 lapply returns a list of the same length as X, each element of which is the result of applying FUN to the corresponding element of X.
 
 sapply is a user-friendly version and wrapper of lapply by default returning a vector, matrix or, if simplify = "array", an array if appropriate, by applying simplify2array(). sapply(x, f, simplify = FALSE, USE.NAMES = FALSE) is the same as lapply(x, f).
@@ -13,7 +13,7 @@ replicate is a wrapper for the common use of sapply for repeated evaluation of a
 simplify2array() is the utility called from sapply() when simplify is not false and is similarly called from mapply().
 
 
-Usage
+### Usage
 
 `lapply(X, FUN, …)`
 
